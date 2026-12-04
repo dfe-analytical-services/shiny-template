@@ -6397,7 +6397,7 @@
       "checksum": "40efbc919dc9128532db4e85193c1b2e"
     },
     ".github/workflows/deploy-shiny.yaml": {
-      "checksum": "a0bc62ced23576361c0f34fb97f134e8"
+      "checksum": "a7a58d5cccd2f2c0ecfcc4f5ce254515"
     },
     ".github/workflows/lint.yaml": {
       "checksum": "db7c5661bd52696cbed5255f3e4003e4"
@@ -6412,7 +6412,7 @@
       "checksum": "87ea1a829872a421170c93a82fa13ec7"
     },
     ".Rprofile": {
-      "checksum": "5333e043fc0ace6e5f86bb8bdb647e88"
+      "checksum": "e731175e7b513906bfad6a8a4b2fa2ec"
     },
     "azure-pipelines.yml": {
       "checksum": "64b13828a412365bdf6304657d45accc"
