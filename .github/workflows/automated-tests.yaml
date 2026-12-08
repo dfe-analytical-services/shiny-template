@@ -9,3 +9,5 @@ name: Automated tests
 jobs:
   automatedTests:
     uses: dfe-analytical-services/dfeshiny/.github/workflows/automated_tests_template.yaml@git_lfs
+    with:
+      use_lfs: 'true'

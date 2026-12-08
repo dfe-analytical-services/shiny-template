@@ -6418,7 +6418,7 @@
       "checksum": "77be57c13ad26e41e53c8b617020a9df"
     },
     ".github/workflows/automated-tests.yaml": {
-      "checksum": "7f6c6289f2805ff80040ce07ee547866"
+      "checksum": "ed2c874d244d624434f771d5cfd58267"
     },
     ".github/workflows/deploy-shiny.yaml": {
       "checksum": "a0bc62ced23576361c0f34fb97f134e8"
@@ -6436,7 +6436,7 @@
       "checksum": "87ea1a829872a421170c93a82fa13ec7"
     },
     ".Rprofile": {
-      "checksum": "c6498d813d4e7f5baac17d74c11a4ccd"
+      "checksum": "6068dffdc4903ca10f18de7162824016"
     },
     "azure-pipelines.yml": {
       "checksum": "64b13828a412365bdf6304657d45accc"
