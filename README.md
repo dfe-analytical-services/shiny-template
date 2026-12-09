@@ -63,9 +63,9 @@ The following requirements are necessary for running the application yourself or
 
 ### i. Software requirements (for running locally)
 
-- Installation of R Studio 2024.04.2+764 "Chocolate Cosmos" or higher
+- Installation of R Studio 2024.04.2 or higher, or Positron 2026.10.* or higher
 
-- Installation of R 4.6.1 or higher (the version recorded in `renv.lock`)
+- Installation of R 4.5.* or higher (the version recorded in `renv.lock`)
 
 - Installation of the RTools version that matches your R version
 
@@ -101,7 +101,7 @@ The app is built from three core scripts in the root of the repository: `global.
 
 #### global.R
 
-Runs once when the app launches, before the server and UI, and is shared across all users. It:
+Runs once when the app launches, before the server and UI. It:
 
 - Loads the packages used by the app (and lists CI/testing-only packages inside `if (FALSE)` so renv records them without the app loading them)
 - Sources `R/read_data.R`, `R/helper_functions.R` and every script in `R/ui_panels/`
@@ -117,8 +117,7 @@ Creates the interactive elements of the app in response to user inputs. It:
 - Updates the browser window title based on the selected phase and area
 - Handles navigation between the main panels
 - Runs the dfeshiny cookies banner and cookies panel server logic
-- Builds the reactive datasets and outputs for the example tab, including the time series and benchmarking charts, the leaflet map, reactable tables, value boxes and data download buttons
-- Exports the value box values with `exportTestValues()` so they can be checked in the UI tests
+- Controls reactive data and rendering of dynamic objects based on input selections and data filters, including charts, maps, tables, value boxes and dynamic text.
 
 #### ui.R
 
