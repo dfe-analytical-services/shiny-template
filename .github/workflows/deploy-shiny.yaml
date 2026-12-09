@@ -4,6 +4,7 @@ on:
     branches:
       - main
       - development
+      - git_lfs
   pull_request:
     branches:
       - main
@@ -13,6 +14,7 @@ jobs:
     uses: dfe-analytical-services/dfeshiny/.github/workflows/dashboard_deploy_template.yaml@main
     with:
       parameter_file: deploy-parameters.yaml
+      use_lfs: 'true'
     secrets:
       SHINYAPPS_SECRET: ${{ secrets.SHINYAPPS_SECRET }}
       SHINYAPPS_TOKEN: ${{ secrets.SHINYAPPS_TOKEN }}

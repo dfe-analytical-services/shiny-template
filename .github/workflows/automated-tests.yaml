@@ -3,9 +3,11 @@ on:
     branches:
       - main
   pull_request:
-      
+
 name: Automated tests
 
 jobs:
   automatedTests:
     uses: dfe-analytical-services/dfeshiny/.github/workflows/automated_tests_template.yaml@main
+    with:
+      use_lfs: 'true'
